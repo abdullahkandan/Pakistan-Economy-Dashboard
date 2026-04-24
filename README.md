@@ -1,5 +1,6 @@
 # Pakistan-Economy-Dashboard
 The Story
+
 Everyone talks about Pakistan's trade deficit. Nobody talks about the one number that has quietly held the economy together for two decades.
 In 2024, overseas Pakistanis sent home $35 billion in remittances — more than Pakistan's textile exports, more than its rice and cotton combined, more than foreign direct investment, and more than foreign aid. This dashboard was built to tell that story with data.
 The project explores five interconnected questions:
@@ -13,15 +14,25 @@ How have remittances compared to Pakistan's foreign exchange reserves during eco
 The answers are counterintuitive, and that's the point.
 
 Dashboard Pages
+
 Page 1 — The Shock
+
 A side-by-side bar chart comparing Pakistan's five largest export categories (textiles, cotton, cereals, apparel, made-up textile articles) against total remittance inflows for 2024. The remittances bar is roughly double the largest export category. This is the hook.
+
 Page 2 — The Trend
+
 A dual-axis line chart spanning 2000–2024. Left axis: annual remittance inflows in USD billions. Right axis: PKR/USD exchange rate. As the rupee depreciates, remittances rise — the economic crisis feeds its own cushion. The correlation is visible and striking.
+
 Page 3 — Where It Comes From
+
 A bubble map showing remittance inflows by source country. Saudi Arabia and the UAE dominate. The UK and USA contribute in the second tier. The story here: the Pakistani diaspora holding this economy up is predominantly Gulf-based blue-collar workers, not the Silicon Valley narrative people assume.
+
 Page 4 — The Crisis Cushion
+
 A dual-line chart comparing Pakistan's total foreign exchange reserves against remittance inflows from 2000–2024. During the 2022–23 reserve crisis — when Pakistan's reserves collapsed to below $4 billion and the country was weeks from default — remittances kept flowing. The diaspora was the floor.
+
 Page 5 — The Insight
+
 A clean summary slide designed as a thumbnail. One number ($35B), three comparison stats (2× textiles, 5× FDI, 8% of GDP), one conclusion. Minimal design, maximum clarity.
 
 Key Findings
