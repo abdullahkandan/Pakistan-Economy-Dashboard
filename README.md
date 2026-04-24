@@ -45,3 +45,7 @@ Saudi Arabia and the UAE together account for the majority of remittance inflows
 4. Remittances provided stability during Pakistan's 2022–23 reserve crisis.
 When Pakistan's foreign exchange reserves collapsed to critically low levels in late 2022 and early 2023, remittances continued flowing at scale. Unlike FDI (which dried up) or foreign aid (which was conditional and delayed), remittances are structurally resilient — they are driven by family obligation, not market conditions.
 
+World Bank Open Data — four indicators pulled directly from their public portal (remittances, exchange rate, FX reserves, GDP). All free, no account needed, downloadable as CSV.
+
+State Bank of Pakistan (SBP) — two files from their EasyData portal and publications page (country-wise remittances breakdown going back to 1972, and exports by HS commodity code). Official central bank data, publicly accessible.
+
